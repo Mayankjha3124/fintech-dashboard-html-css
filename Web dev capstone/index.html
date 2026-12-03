@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Tidewell is a money app for everyday banking: accounts, cards, insights and simple pricing.">
+<title>Tidewell – Everyday banking, made calm</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Tidewell</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#activity">Activity</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Open an account</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Everyday banking, made calm.</h1>
+      <p class="lead">Spend, save and send from one account. See where your money goes without opening a spreadsheet.</p>
+      <form class="signup" action="#contact" method="get">
+        <label for="hero-email" class="visually">Email address</label>
+        <input id="hero-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn" type="submit">Get started</button>
+      </form>
+      <p class="small">Free to open. No minimum balance.</p>
+    </div>
+    <figure>
+      <img alt="Illustration of a bank card above a rising balance chart" width="480" height="320" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 320'%3E%3Crect width='480' height='320' rx='20' fill='%231b2b52'/%3E%3Cpath d='M0 260 L80 240 L160 250 L240 200 L320 210 L400 150 L480 120 V320 H0Z' fill='%232f5bff' opacity='.35'/%3E%3Cpath d='M0 260 L80 240 L160 250 L240 200 L320 210 L400 150 L480 120' fill='none' stroke='%238fa6ff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='60' y='40' width='260' height='150' rx='18' fill='%232f5bff'/%3E%3Ccircle cx='110' cy='85' r='16' fill='%23fff' opacity='.9'/%3E%3Ccircle cx='128' cy='85' r='16' fill='%23fff' opacity='.5'/%3E%3Crect x='90' y='140' width='120' height='10' rx='5' fill='%23fff' opacity='.8'/%3E%3Crect x='90' y='160' width='70' height='8' rx='4' fill='%23fff' opacity='.5'/%3E%3C/svg%3E">
+      <figcaption>Your balance and card, side by side.</figcaption>
+    </figure>
+  </div>
+
+  <section id="overview" aria-labelledby="h-overview">
+    <div class="wrap">
+      <div class="head"><h2 id="h-overview">Your month at a glance</h2><p>A sample view of what you see when you sign in.</p></div>
+      <dl class="stats">
+        <div><dt>Income</dt><dd><span class="n">₹1,45,000</span><span class="d up">↑ 6% vs October</span></dd></div>
+        <div><dt>Spending</dt><dd><span class="n">₹62,430</span><span class="d down">↑ 12% vs October</span></dd></div>
+        <div><dt>Savings rate</dt><dd><span class="n">57%</span><span class="d up">Goal: 50%</span></dd></div>
+        <div><dt>Card limit used</dt><dd><span class="n">31%</span><span class="d">₹38,000 of ₹1,20,000</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="activity" aria-labelledby="h-activity">
+    <div class="wrap">
+      <div class="head"><h2 id="h-activity">Recent transactions</h2><p>Every payment is labelled and sorted as it happens.</p></div>
+      <ul class="tx">
+        <li><article><img alt="" width="48" height="48" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23fde7e8'/%3E%3Ctext x='24' y='32' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23c73a40'%3EZ%3C/text%3E%3C/svg%3E"><div><h3>Zomato</h3><p>Food · 2 Dec · Card ••4821</p></div><data class="down" value="-642">−₹642</data></article></li>
+        <li><article><img alt="" width="48" height="48" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23e0f5ec'/%3E%3Ctext x='24' y='32' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%230b7a55'%3EA%3C/text%3E%3C/svg%3E"><div><h3>Acme Studio</h3><p>Salary · 1 Dec · Bank transfer</p></div><data class="up" value="145000">+₹1,45,000</data></article></li>
+        <li><article><img alt="" width="48" height="48" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23fde7e8'/%3E%3Ctext x='24' y='32' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23c73a40'%3EN%3C/text%3E%3C/svg%3E"><div><h3>Netflix</h3><p>Subscription · 30 Nov · Card ••4821</p></div><data class="down" value="-649">−₹649</data></article></li>
+        <li><article><img alt="" width="48" height="48" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23e0f5ec'/%3E%3Ctext x='24' y='32' font-size='22' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%230b7a55'%3ER%3C/text%3E%3C/svg%3E"><div><h3>Rohan Mehta</h3><p>Transfer · 29 Nov · UPI</p></div><data class="up" value="3500">+₹3,500</data></article></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="h-features">
+    <div class="wrap">
+      <div class="head"><h2 id="h-features">Built for how you use money</h2></div>
+      <ul class="features">
+        <li><h3>Instant transfers</h3><p>Send money by UPI or bank transfer in seconds, any day of the week.</p></li>
+        <li><h3>Spending insights</h3><p>See food, travel and bills by category, and set a limit for each.</p></li>
+        <li><h3>Card controls</h3><p>Freeze your card, set limits and turn on international use from the app.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pricing" aria-labelledby="h-pricing">
+    <div class="wrap">
+      <div class="head"><h2 id="h-pricing">Simple pricing</h2><p>Start free. Upgrade when you need more accounts or cards.</p></div>
+      <input class="billing-radio" type="radio" name="bill" id="bill-m" checked>
+      <input class="billing-radio" type="radio" name="bill" id="bill-y">
+      <div class="billing" role="group" aria-label="Billing period">
+        <label for="bill-m">Monthly</label>
+        <label for="bill-y">Yearly · save 20%</label>
+      </div>
+      <div class="plans">
+        <article class="plan"><h3>Basic</h3><p class="price">Free</p>
+          <ul><li>1 savings account</li><li>Virtual debit card</li><li>5 free transfers a month</li></ul>
+          <a class="btn soft" href="#contact">Start free</a></article>
+        <article class="plan featured"><h3>Plus</h3>
+          <p class="price"><span class="monthly">₹199</span><span class="yearly">₹159</span> <small>/month</small></p>
+          <ul><li>3 accounts and sub-wallets</li><li>Unlimited transfers</li><li>Spending insights</li><li>Metal card, no forex fee</li></ul>
+          <a class="btn" href="#contact">Choose Plus</a></article>
+        <article class="plan"><h3>Business</h3>
+          <p class="price"><span class="monthly">₹799</span><span class="yearly">₹639</span> <small>/month</small></p>
+          <ul><li>Unlimited accounts and users</li><li>GST-ready invoicing</li><li>Bulk payouts</li></ul>
+          <a class="btn soft" href="#contact">Choose Business</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <div class="wrap contact">
+      <div>
+        <h2 id="h-contact">Open an account</h2>
+        <p class="small" style="font-size:1rem">It takes about five minutes. You will need your PAN and a phone number linked to Aadhaar.</p>
+        <ul><li>✔ No paperwork or branch visit</li><li>✔ Card delivered in 3 working days</li><li>✔ Support every day, 8am to 10pm</li></ul>
+      </div>
+      <form class="full" action="#" method="post">
+        <label class="f" for="name">Full name<input id="name" name="name" type="text" autocomplete="name" required></label>
+        <label class="f" for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        <label class="f" for="plan">Plan<select id="plan" name="plan"><option>Basic</option><option selected>Plus</option><option>Business</option></select></label>
+        <label class="f" for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91"></label>
+        <fieldset class="wide"><legend>What will you use it for?</legend>
+          <label class="opt"><input type="checkbox" name="use" value="daily" checked> Daily spending</label>
+          <label class="opt"><input type="checkbox" name="use" value="savings"> Savings</label>
+          <label class="opt"><input type="checkbox" name="use" value="business"> Business payments</label>
+        </fieldset>
+        <label class="f wide" for="msg">Anything we should know? <textarea id="msg" name="message"></textarea></label>
+        <div class="wide"><button class="btn" type="submit">Create my account</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="#top" style="opacity:1">Tidewell</a><p style="opacity:.75;margin-top:10px;max-width:34ch">Everyday banking for people who would rather not think about banking.</p></div>
+      <nav aria-label="Footer"><h2>Explore</h2><ul><li><a href="#overview">Overview</a></li><li><a href="#features">Features</a></li><li><a href="#pricing">Pricing</a></li></ul></nav>
+      <div><h2>Contact</h2><ul><li><a href="mailto:help@tidewell.example">help@tidewell.example</a></li><li><a href="tel:+911800000000">1800 000 000</a></li></ul></div>
+    </div>
+    <small>© 2026 Tidewell. A demo design with sample data, not a real bank.</small>
+  </div>
+</footer>
+</body>
+</html>
